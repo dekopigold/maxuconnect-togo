@@ -45,3 +45,15 @@ Les commerçants vendent déjà par WhatsApp, et les commandes se perdent dans l
 ## Suite envisagée
 
 Sonder MaxuConnect (voie A) et prototyper en parallèle un seul secteur avec un outil maison (voie B). Si des commerçants de Lomé paient, étendre aux autres métiers.
+
+## Maquette (étape 3 du plan)
+
+Dossier `maquette/` : une PWA sans installation ni compte Meta. Elle simule le WhatsApp du client à côté de l'écran du gérant. Les données restent dans le navigateur.
+
+```
+python -m http.server 5183 --directory maquette
+```
+
+Puis ouvrir http://localhost:5183. Sur téléphone, le simulateur du client est l'onglet « Client ».
+
+Ce que la maquette montre : dépôt avec ticket et acompte, statuts, message « prêt » envoyé au client, réponses automatiques par règles (tarifs, horaires, adresse, état du linge), passage à un employé quand la question est inconnue, deux employés sur un même numéro, recette du jour par moyen de paiement. Les réponses automatiques sont des règles fixes : l'IA viendra à l'étape 6.
