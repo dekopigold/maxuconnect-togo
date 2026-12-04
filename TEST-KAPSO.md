@@ -132,7 +132,7 @@ Une page statique comme la maquette ne peut pas recevoir ces appels. Cette étap
 |---|---|---|---|
 | 04/12/2026 | 0 : réponse du support sur le Togo | Pas encore envoyé | Le bac à sable a accepté le +228 91 51 20 41 en réception de tests, ce qui ne prouve pas qu'un numéro togolais se connecte comme numéro d'activité |
 | 04/12/2026 | 1 : bac à sable fonctionne | Oui | Compte créé, réponse reçue en moins d'une minute, en français |
-| 04/12/2026 | 2 : messages testés, score | 8 sur 8 messages vus corrects | Tarifs exacts, devis 3 000 F juste, pantalon déchiré / tapis / livraison passés à un employé, aucun prix inventé. « Bonjour » seul non vérifié. Défauts : dit « commande » au lieu de « linge », ne cite pas la fermeture à 19 h. |
+| 04/12/2026 | 2 : messages testés, score | 9 sur 9 acceptables après une correction de l'instruction | Tarifs exacts, devis 3 000 F juste, pantalon déchiré / tapis / livraison passés à un employé, aucun prix inventé. Premier essai : « Bonjour » recevait une demande de numéro de ticket, et les horaires sans la fermeture. Après ajout de 4 règles : horaires complets (8 h à 19 h), « Bonjour » reçoit « comment pouvons-nous vous aider ? » (sans la liste des options demandée, à affiner). Petit défaut restant : la réponse sur les horaires recommence par « Bonjour ». |
 | | 3 : numéro connecté (option choisie) | | |
 | | Coût réel du mois (Meta + IA) | | |
 
