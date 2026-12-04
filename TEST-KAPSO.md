@@ -130,11 +130,13 @@ Une page statique comme la maquette ne peut pas recevoir ces appels. Cette étap
 
 | Date | Étape | Résultat | Note |
 |---|---|---|---|
-| | 0 : réponse du support sur le Togo | | |
-| | 1 : bac à sable fonctionne | | |
-| | 2 : 10 messages testés, score /10 | | |
+| 04/12/2026 | 0 : réponse du support sur le Togo | Pas encore envoyé | Le bac à sable a accepté le +228 91 51 20 41 en réception de tests, ce qui ne prouve pas qu'un numéro togolais se connecte comme numéro d'activité |
+| 04/12/2026 | 1 : bac à sable fonctionne | Oui | Compte créé, réponse reçue en moins d'une minute, en français |
+| 04/12/2026 | 2 : messages testés, score | 8 sur 8 messages vus corrects | Tarifs exacts, devis 3 000 F juste, pantalon déchiré / tapis / livraison passés à un employé, aucun prix inventé. « Bonjour » seul non vérifié. Défauts : dit « commande » au lieu de « linge », ne cite pas la fermeture à 19 h. |
 | | 3 : numéro connecté (option choisie) | | |
 | | Coût réel du mois (Meta + IA) | | |
+
+**Point à régler avant un vrai client :** l'agent écrit « Je transmets à un employé » mais, dans ce flux de test, personne n'est prévenu. Il faut un vrai passage de main (boîte partagée ou notification à l'employé) avant de mettre cette phrase devant un client.
 
 ## Décision à la fin
 
